@@ -125,6 +125,17 @@ nav{display:flex;align-items:center;justify-content:space-between;height:72px}
 /* SKILLS */
 .skill-group h4{font-size:1rem;margin-bottom:14px;display:flex;align-items:center;gap:8px}
 .skill-group h4::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.skill-group{border-top:3px solid transparent;background-image:linear-gradient(var(--card),var(--card)),linear-gradient(90deg,var(--accent),var(--accent2));background-origin:border-box;background-clip:padding-box,border-box}
+/* light mode: stronger contrast for accent text & chips */
+[data-theme="light"] .chip{color:#0e7490;background:#ecfeff;border-color:#a5f3fc;font-weight:500}
+[data-theme="light"] .skill-group .chip{color:#334155;background:#f1f5f9;border-color:#e2e8f0}
+[data-theme="light"] .skill-group .chip:hover{color:#0e7490;background:#ecfeff;border-color:#67e8f9}
+[data-theme="light"] .skill-group h4::before{background:linear-gradient(135deg,var(--accent),var(--accent2))}
+[data-theme="light"] .hero .hello,[data-theme="light"] .proj .cat,[data-theme="light"] .t-item .period,[data-theme="light"] .list-card a,[data-theme="light"] .form-msg{color:#0e7490}
+[data-theme="light"] .t-item .period{background:#ecfeff}
+[data-theme="light"] .btn-outline{color:#0e7490;border-color:#06b6d4}
+[data-theme="light"] .btn-outline:hover{color:#fff;background:#0891b2}
+.chip{transition:.2s}
 /* ACHIEVE */
 .list-card{display:flex;align-items:center;gap:16px;padding:20px}
 .list-card .ic{margin:0;width:52px;height:52px;font-size:1.5rem;flex-shrink:0}
