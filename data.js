@@ -41,7 +41,7 @@ window.SITE_DATA = {
       {
         "name": "LinkedIn",
         "icon": "linkedin",
-        "url": "https://www.linkedin.com/in/sojib-kumar-biswas-288883431/"
+        "url": "https://www.linkedin.com/in/sojib-biswas-013079275/"
       },
       {
         "name": "GitHub",
