@@ -140,7 +140,7 @@ function buildPrimitive(parent, key, label, inList){
     file.onchange = () => resizeImage(file.files[0], url => { parent[key] = url; save(); render(); });
     el.oninput = () => { parent[key] = el.value; prev.src = el.value; prev.style.display = el.value ? '' : 'none'; save(); };
     row.append(prev, el, up, clr, file); wrap.appendChild(row);
-    wrap.insertAdjacentHTML('beforeend', '<div class="hint">Paste an image URL / file path (e.g. assets/photo.jpg) or upload one (auto-resized).</div>');
+    wrap.insertAdjacentHTML('beforeend', '<div class="hint">Paste an image URL / file path (e.g. assets/photo.png) or upload one (auto-resized).</div>');
     return wrap;
   }
   if (typeof label === 'string' && COLOR.test(label)) {

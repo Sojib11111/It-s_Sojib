@@ -32,7 +32,7 @@ window.SITE_DATA = {
       "Data Analyst"
     ],
     "tagline": "I build enterprise automation, monitoring and AI solutions that turn raw data into real business value.",
-    "photo": "assets/photo.jpg",
+    "photo": "assets/photo.png",
     "location": "Uttara, Dhaka, Bangladesh",
     "email": "sojibbiswas200@gmail.com",
     "phone": "+8801863823495",
